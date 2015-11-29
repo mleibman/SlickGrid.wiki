@@ -61,9 +61,10 @@ You can subscribe to the above events using a syntax similar to:
         //event handling code.
     });
 
-The handler is called with these arguments:
-e: Slick.EventData, which mimics the jQuery EventData.
-args: event specific data
+The handler is called with these arguments:  
+e: Slick.EventData, which mimics the jQuery EventData.  
+args: event specific data  
+
 Event handlers can also be removed with
 
     gridInstance.onXYZEvent.unsubscribe(fn);
