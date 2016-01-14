@@ -1,6 +1,7 @@
 (Edit the page to let me know how you are using SlickGrid)
 
 <ul>
+<li><a href="http://www.datazap.me" target="_blank">Datazap</a> - Free automotive data log visualization 
 <li><a href="http://rev.informatica.com" target="_blank">REV by Informatica</a> - Intelligent data preparation for everyone</li>
 <li><a href="http://researchanalysis.com" target="_blank">researchanalysis.com</a> - Presenting scientific claims in biomedical research</li>
 <li><a href="http://instructure.com" target="_blank">Instructure</a> (<a href="http://www.canvaslms.com/">Canvas LMS</a>) - Used for gradebook functionality</li>
