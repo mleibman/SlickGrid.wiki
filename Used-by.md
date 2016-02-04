@@ -73,5 +73,6 @@ loaded by JSON.</li>
 <li><a href="http://www.blisshq.com/mp3-tag-editor.html">bliss</a> - a music library organiser designed for installation on music servers, NASes etc. We use SlickGrid in the Tags page.</li>
 <li><a href="http://ps2alerts.com/Alert/2327">PS2Alerts</a> - Planetside 2 Alerts - Tracking planetside alert statistics. Used on the alert statistics pages themselves.</li>
 <li><a href="https://tuvalabs.com/" target="_blank">Tuva Labs</a></li>
+<li><a href="https://github.com/volkanceylan/Serenity" target="_blank">Serenity Framework</a> - ASP.NET MVC application platform designed to simplify and shorten development of data-centric business applications with a service based architecture.</li>
 </ul>
 </ul>
