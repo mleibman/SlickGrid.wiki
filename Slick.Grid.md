@@ -661,6 +661,8 @@ grid.setTopPanelVisibility(true);
 
 <a name="setHeaderRowVisibility" href="Slick.Grid#wiki-setHeaderRowVisibility">#</a> grid.<b>setHeaderRowVisibility</b>(<i>visible</i>)
 
+Note:
+Earlier Versions used `grid.showTopPanel()` and `grid.hideTopPanel()` these have now been replaced with `grid.setTopPanelVisibility(true)` and `grid.setTopPanelVisibility(false);` 
 TODO
 ```javascript
 // put stuff here
