@@ -75,6 +75,6 @@ loaded by JSON.</li>
 <li><a href="https://tuvalabs.com/" target="_blank">Tuva Labs</a></li>
 <li><a href="https://github.com/volkanceylan/Serenity" target="_blank">Serenity Framework</a> - ASP.NET MVC application platform designed to simplify and shorten development of data-centric business applications with a service based architecture.</li>
 <li><a href="https://www.mineset.com/intro/" target="_blank">Mineset</a> - A cloud-based machine learning and data visualization application</li>
-<li><a href="https://dustytavern.com" target="_blank">Dusty Tavern</a> - A brand new gaming community</li>
+<li><a href="http://dustytavern.com" target="_blank">Dusty Tavern</a> - A brand new gaming community</li>
 </ul>
 </ul>
