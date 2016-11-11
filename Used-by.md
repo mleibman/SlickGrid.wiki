@@ -77,6 +77,6 @@ loaded by JSON.</li>
 <li><a href="https://www.mineset.com/intro/" target="_blank">Mineset</a> - A cloud-based machine learning and data visualization application</li>
 <li><a href="http://dustytavern.com" target="_blank">Dusty Tavern</a> - A brand new gaming community</li>
 <li><a href="http://www.lock5stat.com/StatKey/index.html" target="_blank">StatKey</a> - A Web based statistics app</li>
-<li><a href="http://www.primarycareservices.wales.nhs.uk/home" target="_blank">NHS Wales Shared Services (PCS)</li>
+<li><a href="http://www.primarycareservices.wales.nhs.uk/home" target="_blank">NHS Wales Shared Services (PCS)</a> - Web Sites supporting Pharmacy and related processing in Wales Uk.</li>
 </ul>
 </ul>
