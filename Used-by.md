@@ -8,7 +8,7 @@
 <li><a href="https://mapline.com" target="_blank">Mapline</a></li>
 <li><a href="https://vidadigital.com.mx/es/servicio/fábrica-de-software/cotizar-desarrollo-de-aplicación-web/" target="_blank">Cotizar desarrollo de aplicación web</a> por <a href="https://vidadigital.com.mx/" target="_blank">Vida Digital</a></li>
 <li><a href="http://www.daptiv.com" target="_blank">Daptiv Inc.</a></li>
-
+<li><a href="https://quadstat.com" target="_blank">Quadstat</a> - Browser-based statistics software and dataset repository</li>
 <li><a href="http://www.foundor.com" target="_blank">Foundor</a></li>
 <li><a href="http://odata.stackexchange.com" target="_blank">Stack Overflow</a></li>
 <li><a href="http://rentpost.com" target="_blank">RentPost</a></li>
