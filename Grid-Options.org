@@ -11,7 +11,7 @@ As included in the examples or described in stable releases:
 | cellHighlightCssClass|"selected"|A CSS class to apply to cells highlighted via setHighlightedCells().|
 | dataItemColumnValueExtractor | null ||
 | defaultColumnWidth|80||
-| defaultFormatter | defaultFormatter ||
+| defaultFormatter | defaultFormatter |The default formatter if no other formatter is specified. See [[custom formatter|Custom-Formatter]] wiki page|
 | editable | false ||
 | editCommandHandler | queueAndExecuteCommand | _Not listed as a default under options in slick.grid.js_ |
 | editorFactory | null | A factory object responsible to creating an editor for a given cell. Must implement getEditor(column). |
@@ -26,7 +26,7 @@ As included in the examples or described in stable releases:
 | explicitInitialization | false | See: [[http://mleibman.github.com/SlickGrid/examples/example-explicit-initialization.html][Example: Explicit Initialization]] |
 | forceFitColumns | false | Force column sizes to fit into the container (preventing horizontal scrolling). Effectively sets column width to be 1/Number of Columns which on small containers may not be desirable |
 | forceSyncScrolling | false ||
-| formatterFactory | null | A factory object responsible to creating a formatter for a given cell. Must implement getFormatter(column). |
+| formatterFactory | null | A factory object responsible to creating a [[formatter|Custom-Formatter]] for a given cell. Must implement getFormatter(column). |
 | fullWidthRows | false | Will expand the table row divs to the full width of the container, table cell divs will remain aligned to the left |
 | headerRowHeight | 25 ||
 | leaveSpaceForNewRows | false ||
