@@ -41,7 +41,7 @@ The data is passed to the grid via the constructor and can also be accessed usin
 
 * `focusable` (boolean) - Whether or not a cell can be set as "active".
 * `selectable` (boolean) - Whether or not a cell can be selected.
-* `formatter` (Function) - A custom cell formatter.
+* `formatter` (Function) - A [[custom cell formatter|Custom-Formatter]].
 * `editor` (Function) - A custom cell editor.
 * `colspan` (number|string) - Number of columns this cell will span.  Can also contain "*" to indicate that the cell should span the rest of the row.
 
