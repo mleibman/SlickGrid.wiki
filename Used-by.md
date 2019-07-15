@@ -6,7 +6,6 @@
 <li><a href="http://researchanalysis.com" target="_blank">researchanalysis.com</a> - Presenting scientific claims in biomedical research</li>
 <li><a href="http://instructure.com" target="_blank">Instructure</a> (<a href="http://www.canvaslms.com/">Canvas LMS</a>) - Used for gradebook functionality</li>
 <li><a href="https://mapline.com" target="_blank">Mapline</a></li>
-<li><a href="https://app.quadstat.net/dataset/r-dataset-package-plyr-baseball" target="_blank">Quadstat baseball Dataset</a> - Link to Slickgrid-enabled Dataset. This particular dataset is a dataset from the R Project called `baseball`. Quadstat is based on Drupal 8 and a number of other open source libraries including Slickgrid.</li>
 <li><a href="https://vidadigital.com.mx/es/servicio/fábrica-de-software/cotizar-desarrollo-de-aplicación-web/" target="_blank">Cotizar desarrollo de aplicación web</a> por <a href="https://vidadigital.com.mx/" target="_blank">Vida Digital</a></li>
 <li><a href="http://www.daptiv.com" target="_blank">Daptiv Inc.</a></li>
 <li><a href="http://www.foundor.com" target="_blank">Foundor</a></li>
