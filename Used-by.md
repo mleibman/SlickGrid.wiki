@@ -10,6 +10,7 @@
 <li><a href="http://www.daptiv.com" target="_blank">Daptiv Inc.</a></li>
 <li><a href="http://www.foundor.com" target="_blank">Foundor</a></li>
 <li><a href="http://odata.stackexchange.com" target="_blank">Stack Overflow</a></li>
+<li><a href="https://www.quadstat.net" target="_blank">Quadstat</a> - an open source statistical web application for management and analysis of datasets.</li>
 <li><a href="http://rentpost.com" target="_blank">RentPost</a></li>
 <li><a href="http://www.galleryserverpro.com" target="_blank">Gallery Server</a></li>
 <li><a href="http://projectdirigible.com/">Project Dirigible</a> at Resolver Systems</li>
