@@ -1,7 +1,6 @@
 (Edit the page to let me know how you are using SlickGrid)
 
 <ul>
-<li><a href="https://r-data.pmagunia.com" target="_blank">R-Data</a> - R Data is a small online statistical tool for dataset management and basic statical analysis. It uses SlickGrid to present editable spreadsheets for viewing and filtering.
 <li><a href="http://www.datazap.me" target="_blank">Datazap</a> - Free automotive data log visualization 
 <li><a href="http://rev.informatica.com" target="_blank">REV by Informatica</a> - Intelligent data preparation for everyone</li>
 <li><a href="http://researchanalysis.com" target="_blank">researchanalysis.com</a> - Presenting scientific claims in biomedical research</li>
