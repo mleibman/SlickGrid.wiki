@@ -1,7 +1,7 @@
 (Edit the page to let me know how you are using SlickGrid)
 
 <ul>
-<li><a href="https://r-data.pmagunia.com" target="_blank">https://r-data.pmagunia.com</a> - A number of R datasets are formatted with Slickgrid. A description about the dataset is also given along with a link to the R project.</li>
+<li><a href="https://r-data.pmagunia.com" target="_blank">R Data</a> - A number of R datasets are formatted with Slickgrid. A description about the dataset is also given along with a link to the R project.</li>
 <li><a href="http://www.datazap.me" target="_blank">Datazap</a> - Free automotive data log visualization 
 <li><a href="http://rev.informatica.com" target="_blank">REV by Informatica</a> - Intelligent data preparation for everyone</li>
 <li><a href="http://researchanalysis.com" target="_blank">researchanalysis.com</a> - Presenting scientific claims in biomedical research</li>
